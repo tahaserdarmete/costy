@@ -26,7 +26,10 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   // Hangi sayfadayız? Eğer anasayfada isek API'dan ürünleri al ve arayüze render et. Değilsek (sepet sayfasındaysak) bu durumda sepete eklenen ürünleri render et.
 
-  if (window.location.pathname.includes("/index.html")) {
+  if (
+    window.location.pathname === "/" || // Netlify için
+    window.location.pathname.includes("/index.html")
+  ) {
     // API'dan ürünleri aldıktan sonra her bir ürün için arayüze bir html renderla
 
     // API'dan ürünleri al
