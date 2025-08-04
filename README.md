@@ -11,14 +11,20 @@ Costy is a modern, dynamic shopping application developed using HTML, JavaScript
 - ⚡ Real-time user interaction
 - 🎨 Modern and responsive design with SCSS
 
+
+
 ## 🛠️ Technologies Used
 
 - HTML5
 - JavaScript
 - SCSS
 
-🌐 Live Demo
-🔗
+
+
+## 🌐 Live Demo
+🔗 https://costy01.netlify.app/
+
+
 
 ## 🖼️ Screenshot
 <img src="costy.gif" />
